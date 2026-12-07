@@ -68,7 +68,7 @@ The program also displays annual base rent, estimated occupancy cost, monthly re
 
 ## How to Run
 
-1. Open the <a href="https://colab.research.google.com/drive/17o2ltka3FbdmQiDhBkARE402mcQskZum">SiteWise Google Colab Notebook</a>.
+1. Open the [SiteWise Google Colab Notebook](https://colab.research.google.com/drive/17o2Itka3FbdmQiDhBkARE402mcQskZum?usp=sharing).
 2. Select **Runtime → Run all** to execute the program.
 3. Follow the prompts to enter business requirements and property information.
 4. Review the property comparison, eligibility results, and final recommendation.
